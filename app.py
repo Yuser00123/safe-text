@@ -6,5 +6,13 @@ app = Flask(__name__)
 def home():
     return render_template('index.html')
 
+@app.route('/encrypt')
+def encryption_page():
+    return render_template('encrypt.html')
+
+@app.route('/decrypt')
+def decryption_page():
+    return render_template('decrypt.html')
+
 if __name__ == '__main__':
     app.run(debug=True)
