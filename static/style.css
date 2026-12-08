@@ -70,3 +70,11 @@ button:active{
     animation-timing-function: ease;
     animation-direction: alternate;
 }
+
+.hide{
+    display: none;
+}
+
+.show{
+    display: flex;
+}

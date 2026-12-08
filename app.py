@@ -8,7 +8,7 @@ def home():
 
 @app.route('/encrypt')
 def encryption_page():
-    return render_template('encrypt.html')
+    return render_template('encrypt.html', hide_or_show='hide')
 
 @app.route('/decrypt')
 def decryption_page():
