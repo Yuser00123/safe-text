@@ -10,10 +10,10 @@
             <p>Enter the text you want to encrypt below and click the encrypt button.</p>
             <form method="POST" id="encrypter" action="/encrypting">
                 <label for="enc-text">Enter text to encrypt:</label>
-                <textarea id="enc-text" name="enc-text" placeholder="Enter the text" form="encrypter" cols="80" rows="60" required autofocus></textarea>
+                <textarea id="enc-text" name="enc-text" placeholder="Enter the text" form="encrypter" cols="60" rows="15" required autofocus></textarea>
                 <label for="enc-key">Enter the key to encrypt with:</label>
                 <input id="enc-key" name="enc-key" placeholder="Enter random string" form="encrypter" required>
-                <button>Encrypt</button>
+                <button>ENCRYPT</button>
             </form>
             <div class="result {{ hide_or_show }}">
                 <h2>ENCRYPTED TEXT</h2>

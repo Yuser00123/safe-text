@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>SafeText - Decrypt</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1><u><strong>DECRYPTION</strong></u></h1>
+        <div class="container">
+            <p>Enter the text you want to decrypt below and click the decrypt button.</p>
+            <form method="POST" id="decrypter" action="decrypting">
+                <label for="dec-text">Enter text to decrypt:</label>
+                <textarea id="dec-text" name="dec-text" placeholder="Enter the text" form="decrypter" cols="60" rows="15" required autofocus></textarea>
+                <label for="dec-key">Enter the key to decrypt with:</label>
+                <input id="dec-key" form="decrypter" name="dec-key" placeholder="Enter the encryption key" required>
+                <button>DECRYPT</button>
+            </form>
+            <div class=""
+        </div>
+    </body>
+</html>
