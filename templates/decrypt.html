@@ -8,14 +8,17 @@
         <h1><u><strong>DECRYPTION</strong></u></h1>
         <div class="container">
             <p>Enter the text you want to decrypt below and click the decrypt button.</p>
-            <form method="POST" id="decrypter" action="decrypting">
+            <form method="POST" id="decrypter" action="/decrypt">
                 <label for="dec-text">Enter text to decrypt:</label>
                 <textarea id="dec-text" name="dec-text" placeholder="Enter the text" form="decrypter" cols="60" rows="15" required autofocus></textarea>
                 <label for="dec-key">Enter the key to decrypt with:</label>
                 <input id="dec-key" form="decrypter" name="dec-key" placeholder="Enter the encryption key" required>
                 <button>DECRYPT</button>
             </form>
-            <div class=""
+            <div class="result {{ hide_or_show }}">
+                <h2>DECRYPTED TEXT</h2>
+                <textarea id="dec-result" cols="60" rows="15" readonly>{{ decrypted_text }}</textarea>
+            </div>
         </div>
     </body>
 </html>
