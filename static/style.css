@@ -78,3 +78,13 @@ button:active{
 .show{
     display: flex;
 }
+
+textarea{
+    width: 550px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 3.5px solid black;
+    font-family: 'Redaction 35', system-ui;
+    font-size: 20px;
+    margin: 10px;
+}
