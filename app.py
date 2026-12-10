@@ -14,5 +14,30 @@ def encryption_page():
 def decryption_page():
     return render_template('decrypt.html', hide_or_show='hide')
 
+def insert_word(word_list, key):
+    result = []
+    for word in word_list:
+        result.append(key)
+        result.append(word)
+    return result
+
+
+@app.route('/encrypt', methods=['POST'])
+def encrypt():
+    text = request.form['enc-text'].strip()
+    key = request.form['enc-key'].strip()
+    words_list = text.split()
+    new_list = insert_word(words_list, key)
+    good_list = insert_word(new_list, ' ')
+    char_list = []
+    for i in new_list:
+        for j in i:
+            a
+            char_list.append(j)
+    char_code = []
+    for i in char_list:
+        char_code.append(ord(i))
+
+
 if __name__ == '__main__':
     app.run(debug=True)
