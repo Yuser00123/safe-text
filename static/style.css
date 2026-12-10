@@ -77,6 +77,7 @@ button:active{
 
 .show{
     display: flex;
+    flex-direction: column;
 }
 
 textarea{
@@ -91,4 +92,14 @@ textarea{
     min-width: 500px;
     min-height: 60px;
     max-width: 580px;
+}
+
+input{
+    width: 400px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 3px solid black;
+    height: 45px;
+    font-size: 15px;
+    font-family: 'Redaction 35', system-ui;
 }
