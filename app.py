@@ -30,9 +30,8 @@ def encrypt():
     new_list = insert_word(words_list, key)
     good_list = insert_word(new_list, ' ')
     char_list = []
-    for i in new_list:
+    for i in good_list:
         for j in i:
-            a
             char_list.append(j)
     char_code = []
     for i in char_list:
