@@ -36,7 +36,14 @@ def encrypt():
             char_list.append(j)
     char_code = []
     for i in char_list:
-        char_code.append(ord(i))
+        if i != ' ':
+            char_code.append(str(ord(i)))
+        else:
+            char_code.append(' ')
+    final_text = '-'.join(char_code)
+    return render_template('encrypt.html', hide_or_show='show', encrypted_text=final_text)
+    
+
 
 
 if __name__ == '__main__':
