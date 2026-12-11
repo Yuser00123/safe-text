@@ -51,6 +51,8 @@ def decrypt():
     for i in splitted_text:
         if i != ' ' and i != '':
             new_text.append(chr(int(i)))
+        else:
+            new_text.append(' ')
     good_text = ''.join(new_text)
     better_text = good_text.split()
     best_text = []
