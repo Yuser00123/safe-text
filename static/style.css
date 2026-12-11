@@ -12,6 +12,12 @@ body{
     font-size: 25px;
 }
 
+.btn-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
 .container{
     width: 600px;
     height: auto;
