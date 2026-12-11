@@ -16,7 +16,7 @@ body{
     display: flex;
     flex-direction: row;
     gap: 20px;
-    max-width: 550px;
+    max-width: 600px;
 }
 
 .container{
