@@ -42,7 +42,26 @@ def encrypt():
     final_text = '-'.join(char_code)
     return render_template('encrypt.html', hide_or_show='show', encrypted_text=final_text)
     
+@app.route('/decrypt', methods=['POST'])
+def decrypt():
+    text = request.form['dec-text'].strip()
+    key = request.form['dec-key'].strip()
+    splitted_text = text.split('-')
+    new_text = []
+    for i in splitted_text:
+        if i != ' ' and i != '':
+            new_text.append(chr(int(i)))
+    good_text = ''.join(new_text)
+    better_text = good_text.split()
+    best_text = []
 
+    for j in better_text:
+        if j != key:
+            best_text.append(j)
+    
+    final_text = ' '.join(best_text)
+    return render_template('decrypt.html', hide_or_show='show', decrypted_text=final_text)
+    
 
 
 if __name__ == '__main__':
