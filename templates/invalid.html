@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Invalid</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <link rel="icon" type="image/png" href="{{ url_for('static', filename='favicon.png') }}">
+    </head>
+    <body>
+        <div class="container">
+            <h1>INVALID KEY</h1>
+            <img src="{{ url_for('static', filename='cross.png') }}">
+            <p>The key you provided is not the correct key which was used to encrypt this text, please provide the correct one.</p>
+            <div class="btn-container">
+                <button onclick="window.location.href=`{{ url_for('decrypter') }}`">TRY AGAIN</button>
+                <button onclick="window.location.href=`{{ url_for('home') }}`">HOME</button>
+            </div>
+        </div>
+    </body>
+</html>

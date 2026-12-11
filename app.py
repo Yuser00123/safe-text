@@ -55,15 +55,18 @@ def decrypt():
             new_text.append(' ')
     good_text = ''.join(new_text)
     better_text = good_text.split()
-    best_text = []
+    if better_text[0] == key:
 
-    for j in better_text:
-        if j != key:
-            best_text.append(j)
+        best_text = []
+
+        for j in better_text:
+            if j != key:
+                best_text.append(j)
     
-    final_text = ' '.join(best_text)
-    return render_template('decrypt.html', hide_or_show='show', decrypted_text=final_text)
-    
+        final_text = ' '.join(best_text)
+        return render_template('decrypt.html', hide_or_show='show', decrypted_text=final_text)
+    else:
+        return render_template('invalid.html')
 
 
 if __name__ == '__main__':
