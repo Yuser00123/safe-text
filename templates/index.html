@@ -8,12 +8,13 @@
     <body>
         <h1><u><strong>SafeText</strong></u></h1>
         <div class="container">
-            <p>WELCOME to SafeText!</p>
+            <p>WELCOME TO SafeText!</p>
             <p>You can encrypt or decrypt your text with our secure encryption algorithm.</p>
             <div class="btn-container">
                 <button onclick="window.location.href=`{{ url_for('encryption_page') }}`">ENCRYPT</button>
                 <button onclick="window.location.href=`{{ url_for('decryption_page') }}`">DECRYPT</button>
+                <button class="special" onclick="window.location.href=`{{ url_for('usage_instructions') }}`">HOW TO USE</button>
             </div>
         </div>
     </body>
-</html>
+</html> 

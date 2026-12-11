@@ -68,6 +68,9 @@ def decrypt():
     else:
         return render_template('invalid.html')
 
+@app.route('/usage')
+def usage_instructions():
+    return render_template('how_to_use.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
