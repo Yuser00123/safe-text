@@ -19,8 +19,16 @@
             <div class="result {{ hide_or_show }}">
                 <h2>DECRYPTED TEXT</h2>
                 <textarea id="dec-result" cols="60" rows="15" readonly>{{ decrypted_text }}</textarea>
+                <button onclick="copyText()">COPY TEXT</button>
             </div>
         </div>
         <button onclick="window.location.href=`{{ url_for('home') }}`">HOME</button>
+        <script>
+            function copyText() {
+                text = document.getElementById("dec-result").value;
+                navigator.clipboard.writeText(text);
+                alert("Text copied to clipboard!");
+            }
+        </script>
     </body>
 </html>

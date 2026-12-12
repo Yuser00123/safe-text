@@ -19,8 +19,16 @@
             <div class="result {{ hide_or_show }}">
                 <h2>ENCRYPTED TEXT</h2>
                 <textarea id="enc-result" readonly>{{ encrypted_text }}</textarea>
+                <button onclick="copyText()">COPY TEXT</button>
             </div>
         </div>
         <button onclick="window.location.href=`{{ url_for('home') }}`">HOME</button>
+        <script>
+            function copyText() {
+                text = document.getElementById("enc-result").value;
+                navigator.clipboard.writeText(text);
+                alert("Text copied to clipboard!");
+            }
+        </script>
     </body>
 </html>
